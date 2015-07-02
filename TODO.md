@@ -1,0 +1,11 @@
+- [ ] Server:  Bitcoin Key Pair Generation.
+- [ ] Server:  Bitcoin Tx Receiving.
+- [ ] Server:  Signature Verify.
+- [ ] Server:  Accounting by Bitcoin Signature. [Many User](https://github.com/mengskysama/shadowsocks/tree/manyuser)
+- [ ] Server:  Register Information(IP, Port, Bitcoin Address) to Center Server.
+- [ ] Server:  Broadcast Information via Bitcoin Networks.
+- [ ] Android: Bitcoin Key Pair Generation.
+- [ ] Android: Bitcoin UTXO From API.
+- [ ] Android: Bitcoin Tx Sending.
+- [ ] Android: Bitcoin Message Signing.
+- [ ] Android: Data Usage Accounting.
